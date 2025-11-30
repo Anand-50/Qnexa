@@ -1,0 +1,126 @@
+/* Banner (reuse About style) */
+.about-banner {
+  background: #06094a;
+  padding: 72px 0;
+  text-align: center;
+}
+.about-banner h1 {
+  color: #fff;
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Testimonials wrapper */
+.testimonials-section {
+  background: #fff;
+  padding-top: 0 !important;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+.testimonials-wrap {
+  max-width: 1200px;
+  margin: 36px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  position: relative;
+}
+
+/* Nav arrows */
+.nav-arrow {
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #222;
+  font-size: 28px;
+  line-height: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(12,18,40,0.03);
+}
+.nav-arrow:hover { transform: translateY(-2px); }
+
+/* main testimonial card */
+.testimonial-card {
+  width: 86%;
+  max-width: 960px;
+  text-align: center;
+  padding: 18px 48px 36px;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Title */
+.testimonial-title {
+  margin: 0 0 14px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2b2b2b;
+}
+
+/* Quote text: center column like screenshot */
+.testimonial-quote {
+  margin: 0 auto 18px;
+  max-width: 1000px;
+  color: #3b3b3b;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* Author & role */
+.testimonial-author {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #0b1350;
+  font-weight: 700;
+}
+.testimonial-role {
+  margin-top: 8px;
+  color: #6b6b6b;
+  font-size: 14px;
+}
+
+/* stars */
+.rating {
+  margin-top: 12px;
+}
+.star {
+  color: #d6d6d6;
+  font-size: 20px;
+  margin: 0 2px;
+}
+.star.filled { color: #ffb400; }
+
+/* dots */
+.dots {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #dcdcdc;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.dot.active { background: #06094a; box-shadow: 0 2px 6px rgba(6,9,74,0.18); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .testimonials-wrap { gap: 10px; padding: 0 10px; }
+  .testimonial-card { padding: 12px 20px 28px; width: 100%; }
+  .about-banner h1 { font-size: 40px; padding: 48px 0; }
+  .testimonial-quote { font-size: 15px; line-height: 1.7; }
+  .nav-arrow { display: none; } /* hide arrows on small screens */
+}

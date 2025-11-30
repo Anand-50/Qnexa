@@ -1,0 +1,804 @@
+/* Page wrapper */
+.about-page {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  color: #111827;
+  background: #fff;
+}
+
+/* Big navy banner */
+.about-banner {
+  background: #06094a; /* deep navy */
+  padding: 72px 0;
+  text-align: center;
+}
+.about-banner h1 {
+  color: #fff;
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Main content container */
+.about-body {
+  width: 86%;
+  max-width: 1200px;
+  margin: 40px auto 100px auto;
+}
+
+/* Intro paragraphs (wide block like screenshot) */
+.about-intro {
+  margin-bottom: 48px;
+  color: #1b1b3a;
+  line-height: 1.9;
+  font-size: 17px;
+}
+.about-intro p {
+  margin: 20px 0;
+}
+
+/* Two column layout */
+.about-two-col {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Left image */
+.left-image {
+  flex: 0 0 48%;
+  display: flex;
+  justify-content: center;
+}
+.left-image img {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(10, 10, 20, 0.04);
+}
+
+/* Right accordion column */
+.right-accordion {
+  flex: 0 0 52%;
+}
+
+/* Each accordion box */
+.accordion-box {
+  padding: 12px 0 18px 0;
+}
+
+/* Header row: symbol + title + line */
+.accordion-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Plus/minus symbol on left */
+.symbol {
+  font-size: 26px;
+  font-weight: 700;
+  color: #002b86;
+  width: 26px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  transform-origin: center;
+}
+.symbol.open {
+  color: #002b86;
+}
+
+/* Title and thin underline */
+.heading-and-line {
+  width: 100%;
+}
+.acc-title {
+  font-size: 20px;
+  margin: 0;
+  color: #002b86;
+  font-weight: 700;
+  display: inline-block;
+}
+
+/* thin subtle horizontal line under the title (like screenshot) */
+.acc-underline {
+  height: 1px;
+  background: #e3e6ee;
+  margin-top: 8px;
+  width: 100%;
+}
+
+/* Accordion content hidden/shown */
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 300ms ease, opacity 200ms ease;
+  opacity: 0;
+}
+.accordion-body.show {
+  max-height: 400px; /* enough for paragraph */
+  opacity: 1;
+  margin-top: 12px;
+}
+.accordion-body p {
+  margin: 0;
+  line-height: 1.7;
+  color: #33364a;
+  font-size: 15.5px;
+}
+
+/* bottom statement (centered across right column) */
+.bottom-statement {
+  margin-top: 28px;
+  color: #001b4d;
+  font-weight: 600;
+  font-size: 15.5px;
+}
+
+/* Responsive: stack columns on narrow screens */
+@media (max-width: 980px) {
+  .about-banner h1 {
+    font-size: 40px;
+    padding: 18px 0;
+  }
+
+  .about-body {
+    width: 92%;
+    margin-top: 24px;
+  }
+
+  .about-two-col {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .left-image {
+    order: 0;
+  }
+
+  .right-accordion {
+    order: 1;
+  }
+
+  .symbol {
+    font-size: 22px;
+  }
+
+  .acc-title {
+    font-size: 18px;
+  }
+}
+
+/* ========== Sectors section ========== */
+.sectors-wrapper {
+  margin-top: 48px;
+  padding: 30px 0 10px 0;
+}
+
+.sectors-intro {
+  margin-bottom: 18px;
+}
+.small-title {
+  color: #c98f18; /* gold-ish accent like screenshot */
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.sectors-main-title {
+  color: #06104d; /* deep navy */
+  margin: 0 0 24px 0;
+  font-size: 36px;
+  letter-spacing: 0.5px;
+}
+
+/* grid: 3 columns desktop, 2 on tablet, 1 on mobile */
+.sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+  align-items: start;
+}
+
+/* each card */
+.sector-card {
+  text-align: center;
+}
+
+.sector-image {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f6f8fb;
+  box-shadow: 0 6px 22px rgba(12, 21, 40, 0.03);
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.sector-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+/* caption */
+.sector-caption {
+  margin-top: 14px;
+  font-weight: 700;
+  color: #111827;
+  font-size: 18px;
+}
+
+/* hover lift */
+.sector-card:hover .sector-image {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(12, 21, 40, 0.08);
+}
+
+/* bottom statement as a straight line centered under the grid */
+.bottom-statement-line {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7ef;
+  text-align: center;
+  color: #001b4d;
+  font-weight: 600;
+  font-size: 15.5px;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 1100px) {
+  .sectors-grid {
+    gap: 22px;
+  }
+  .sector-image img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 900px) {
+  .sectors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sector-image img {
+    height: 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sectors-grid {
+    grid-template-columns: 1fr;
+  }
+  .sector-image img {
+    height: 220px;
+  }
+}
+/* ========== MD / Management section ========== */
+/* ========== MD / Management section ========== */
+.md-section {
+  display: flex;
+  gap: 36px;
+  align-items: center;   /* <-- CENTER IMAGE VERTICALLY */
+  margin: 56px auto 80px auto;
+  width: 86%;
+  max-width: 1200px;
+}
+
+
+.md-image {
+  flex: 0 0 36%;
+  display: block;
+}
+.md-image img {
+  width: 100%;
+  height: 400px;   /* increased height */
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 26px rgba(12, 21, 40, 0.06);
+}
+
+
+.md-content {
+  flex: 1 1 64%;
+}
+.md-name {
+  font-size: 24px;
+  color: #001b4d;
+  margin: 0 0 6px 0;
+  font-weight: 800;
+}
+.md-role {
+  color: #002b86;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* MD text styling */
+.md-content p {
+  line-height: 1.8;
+  color: #33364a;
+  margin-bottom: 14px;
+  font-size: 16.5px;
+}
+
+/* Make sure the bottom-statement-line remains a straight line under all content */
+.bottom-statement-line {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid #e5e7ef;
+  text-align: center;
+  color: #001b4d;
+  font-weight: 600;
+  font-size: 15.5px;
+}
+
+/* Responsive: stack MD section on small screens */
+@media (max-width: 980px) {
+  .md-section {
+    flex-direction: column;
+    gap: 22px;
+    width: 92%;
+  }
+  .md-image {
+    flex: 0 0 auto;
+  }
+  .md-image img {
+    max-height: 360px;
+  }
+  .md-name {
+    font-size: 22px;
+  }
+}
+
+/* further small screens */
+@media (max-width: 600px) {
+  .md-image img {
+    max-height: 300px;
+    border-radius: 8px;
+  }
+  .md-content p {
+    font-size: 15.5px;
+  }
+}
+
+/* ================= QUALITY POLICY — TRUE FULL-BLEED (EDGE-TO-EDGE) ================= */
+/* Use this block AFTER your other CSS rules so it overrides earlier width limits. */
+
+.quality-policy {
+  position: relative;          /* allow offsetting when inside centered containers */
+  left: 50%;                   /* move center point to viewport center */
+  right: 50%;
+  margin-left: -50vw;          /* pull left edge to viewport left */
+  margin-right: -50vw;         /* pull right edge to viewport right */
+  width: 100vw;                /* full viewport width */
+  max-width: 100vw;
+  box-sizing: border-box;
+  background: #06094a;         /* deep navy */
+  color: #fff;
+  padding: 64px 0;             /* vertical spacing only */
+  z-index: 1;
+  overflow: visible;
+}
+
+/* Inner row: control content layout inside the full-bleed container */
+.quality-inner {
+  width: 100%;
+  max-width: 1600px;           /* content max width (adjust if needed) */
+  margin: 0 auto;              /* centers the content area within full-bleed */
+  padding: 0 40px;             /* horizontal breathing inside the content area */
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+/* Left / Right columns */
+.quality-left {
+  flex: 0 0 60%;
+  box-sizing: border-box;
+}
+.quality-right {
+  flex: 0 0 40%;
+  display: flex;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+/* Content styling */
+.quality-left h2 {
+  font-size: 34px;
+  margin: 0 0 18px 0;
+}
+.quality-left p {
+  color: rgba(255,255,255,0.92);
+  line-height: 1.9;
+  margin-bottom: 16px;
+  font-size: 17px;
+}
+
+.download-btn {
+  margin-top: 12px;
+  background: #fff;
+  color: #06094a;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.25);
+}
+
+/* White card on the right */
+.quality-card {
+  width: 100%;
+  background: #fff;
+  color: #0b2347;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+  box-sizing: border-box;
+}
+.quality-card h4 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  color: #001b4d;
+}
+.quality-list { list-style: none; padding: 0; margin: 0; }
+.quality-list li {
+  margin-bottom: 14px;
+  padding-left: 30px;
+  position: relative;
+  line-height: 1.6;
+  color: #243045;
+  font-size: 16px;
+}
+.quality-list li::before{
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  color: #002b86;
+  background: #fff;
+  border-radius: 4px;
+  font-weight: 800;
+  font-size: 12px;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Responsive: stack columns on small screens */
+@media (max-width: 1000px) {
+  .quality-policy {
+    left: 0;
+    right: 0;
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+    padding: 48px 0;
+  }
+  .quality-inner {
+    flex-direction: column;
+    padding: 0 20px;
+    gap: 20px;
+    max-width: 920px;
+  }
+  .quality-left,
+  .quality-right {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  .quality-card {
+    margin-top: 8px;
+    border-radius: 12px;
+  }
+}
+
+
+/* ========== HSE POLICY STYLES ========== */
+.hse-section {
+  width: 100%;
+  background: #efefef; /* light gray band like screenshot */
+  padding: 60px 0;
+  box-sizing: border-box;
+  margin-top: 30px;
+}
+
+.hse-inner {
+  width: 100%;
+  max-width: 1200px;     /* change to taste */
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  box-sizing: border-box;
+}
+
+/* Left column (text + button) */
+.hse-left {
+  flex: 0 0 58%;
+  color: #111827;
+}
+.hse-left h2 {
+  font-size: 36px;
+  margin: 4px 0 18px 0;
+  color: #0b0b0b;
+  font-weight: 800;
+}
+.hse-left p {
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: #1f2937;
+  margin-bottom: 14px;
+}
+
+/* Download button (dark navy filled) */
+.hse-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #06094a;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.12);
+}
+.hse-download .download-icon { font-size: 14px; }
+
+/* Right column (navy card) */
+.hse-right {
+  flex: 0 0 42%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.hse-card {
+  width: 100%;
+  background: #06094a;   /* deep navy card */
+  color: #fff;
+  padding: 36px 28px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(2,6,23,0.12);
+  box-sizing: border-box;
+}
+.hse-card h4 {
+  margin: 0 0 14px 0;
+  font-size: 18px;
+  color: #ffffff;
+}
+.hse-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.hse-list li {
+  position: relative;
+  padding-left: 34px;
+  margin-bottom: 14px;
+  line-height: 1.7;
+  font-size: 15.8px;
+  color: rgba(255,255,255,0.95);
+}
+
+/* check symbol on the left of each li */
+.hse-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  border-radius: 5px;
+  font-weight: 800;
+  font-size: 12px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.2) inset;
+}
+
+/* Responsive rules */
+@media (max-width: 1000px) {
+  .hse-inner {
+    flex-direction: column;
+    padding: 0 20px;
+    gap: 20px;
+  }
+  .hse-left, .hse-right {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  .hse-card {
+    padding: 28px;
+  }
+  .hse-download {
+    margin-top: 8px;
+  }
+}
+
+
+/* ========== CORE VALUES SECTION ========== */
+.core-values-section {
+  width: 100%;
+  padding: 60px 0 80px 0;
+  background: #ffffff;
+}
+
+.core-values-inner {
+  width: 86%;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Titles */
+.core-small-title {
+  color: #c98f18;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+.core-main-title {
+  font-size: 36px;
+  color: #06104d;
+  margin-bottom: 18px;
+}
+.core-desc {
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  line-height: 1.85;
+  color: #33364a;
+  font-size: 16.5px;
+}
+
+/* GRID */
+.core-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+  align-items: start;
+}
+
+/* card */
+.core-card {
+  background: #fff;
+  padding: 34px 24px 38px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(12, 21, 40, 0.06);
+  text-align: center;
+  position: relative;
+}
+
+/* round icon */
+.core-icon {
+  width: 64px;
+  height: 64px;
+  background: #06094a;
+  color: #fff;
+  font-size: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -50px auto 14px;
+}
+
+/* heading & text */
+.core-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #002b86;
+  margin: 12px 0;
+}
+.core-card p {
+  color: #33364a;
+  font-size: 15.5px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* LAST CARD CENTER */
+.core-last {
+  grid-column: 2 / 3; /* centers last card in 3-column grid */
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .core-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .core-last {
+    grid-column: 1 / -1; /* full width center */
+  }
+}
+
+@media (max-width: 600px) {
+  .core-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .core-icon {
+    width: 58px;
+    height: 58px;
+    font-size: 22px;
+    margin: -40px auto 12px;
+  }
+}
+
+
+/* OUR PRESENCE */
+.presence-section {
+  padding: 48px 0 36px;
+  background: #fff;
+}
+
+.presence-inner {
+  width: 86%;
+  max-width: 1200px;
+  margin: 0 auto 20px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.presence-left { flex: 1 0 60%; }
+.presence-right { flex: 1 0 40%; text-align: right; }
+
+.small-title { color:#c98f18; font-weight:600; margin-bottom:6px; }
+.presence-main-title { color:#06104d; font-size:36px; margin:0 0 12px; }
+.presence-desc { color:#222; line-height:1.8; font-size:16px; margin-bottom:18px; }
+
+.presence-loc-title { color:#06104d; margin-top:6px; margin-bottom:8px; }
+.presence-locations { list-style:none; padding:0; margin:0; color:#243045; line-height:1.8; }
+.presence-locations li { margin-bottom:8px; }
+
+.presence-contact-title { color:#06104d; font-weight:700; margin-bottom:12px; text-align:right; }
+.presence-ctas { display:flex; justify-content:flex-end; gap:12px; }
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 16px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+}
+.btn-mail { background:#06094a; color:#fff; }
+.btn-call { background:#06094a; color:#fff; }
+
+/* MAP full width band */
+.presence-map {
+  width:100%;
+  margin-top:18px;
+  /* make map full-bleed: if the surrounding layout is centered, you can use the full-bleed trick,
+     but here we keep it inside the page width. If you want full-bleed, I'll supply the small extra CSS. */
+}
+
+/* iframe fill */
+.presence-map iframe {
+  width: 100%;
+  height: 420px;
+  border: 0;
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .presence-inner { flex-direction:column; text-align:left; }
+  .presence-right { text-align:left; }
+  .presence-ctas { justify-content:flex-start; }
+}

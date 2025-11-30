@@ -1,0 +1,148 @@
+/* Complaints / Appeal Page - styles aligned with About banner */
+
+/* base */
+.complaints-page {
+  font-family: "Inter", Arial, sans-serif;
+  color: #111827;
+  background: #fff;
+}
+
+/* big navy banner (same as About) */
+.complaints-banner {
+  background: #06094a;
+  padding: 72px 0;
+  text-align: center;
+}
+
+.complaints-banner h1 {
+  color: #fff;
+  font-size: 56px;  /* MATCH ABOUT & CONTACT */
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+/* body wrapper */
+.complaints-body {
+  width: 86%;
+  max-width: 1100px;
+  margin: 28px auto 80px;
+}
+.complaints-inner {
+  margin: 0 auto;
+}
+
+/* intro text */
+.complaints-intro .lead {
+  font-size: 15.8px;
+  color: #1f2b45;
+  line-height: 1.9;
+  margin-bottom: 12px;
+}
+.complaints-intro p {
+  font-size: 15.2px;
+  color: #1f2b45;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* form layout */
+.complaint-form {
+  margin-top: 10px;
+}
+
+/* row utilities */
+.row.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+/* fields */
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+.field.full { width: 100%; }
+.field label {
+  font-size: 13px;
+  color: #243045;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/* inputs & textareas */
+.field input[type="text"],
+.field input[type="email"],
+.field input,
+.field textarea {
+  border: 1px solid #d9dbe3;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #1f2b45;
+  outline: none;
+  background: #fff;
+  transition: border-color 120ms ease;
+}
+.field input:focus,
+.field textarea:focus {
+  border-color: #06094a;
+  box-shadow: 0 6px 18px rgba(6,9,74,0.06);
+}
+
+/* larger textareas */
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* consent row */
+.consent-row {
+  margin-top: 6px;
+  margin-bottom: 18px;
+}
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #33364a;
+  font-size: 14px;
+}
+.consent input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 6px;
+}
+
+/* errors */
+.field-error {
+  color: #d63b3b;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* actions */
+.form-actions {
+  margin-top: 6px;
+}
+.submit-btn {
+  background: #06094a;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 8px 22px rgba(6,9,74,0.12);
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .complaints-body { width: 92%; }
+  .row.two-cols { grid-template-columns: 1fr; }
+  .complaints-banner h1 { font-size: 32px; padding: 18px 0; }
+  .nav-toggle { z-index: 1002; }
+}

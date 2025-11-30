@@ -1,0 +1,149 @@
+/* Services page styles */
+
+.services-page {
+  font-family: "Inter", Arial, sans-serif;
+  color: #111827;
+  background: #fff;
+}
+
+/* big navy banner */
+.services-banner {
+  background: #06094a;
+  padding: 72px 0;     /* same height as all pages */
+  text-align: center;
+}
+
+.services-banner h1 {
+  color: #fff;
+  font-size: 56px;     /* same size */
+  margin: 0;
+  font-weight: 700;    /* same weight */
+}
+
+
+/* body wrapper */
+.services-body {
+  width: 86%;
+  max-width: 1240px;
+  margin: 36px auto 80px;
+}
+
+/* grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* card */
+.service-card {
+  display: flex;
+  height: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+
+  background: #06094a;                 /* NAV BLUE (Navbar Color) */
+
+  box-shadow: 0 8px 28px rgba(12, 21, 40, 0.15);
+  transition: transform 220ms ease, box-shadow 220ms ease, background 200ms ease;
+}
+
+
+
+/* left image area - slanted using clip-path */
+.service-image {
+  position: relative;
+  flex: 0 0 45%;
+  height: 100%;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  min-width: 45%;
+  clip-path: polygon(0 0, 76% 0, 100% 100%, 0% 100%);
+}
+
+/* SKY BLUE OUTLINE */
+.service-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 4px solid #3bb9ff;              /* sky blue outline */
+  border-radius: 10px;                    /* smooth corner */
+  clip-path: inherit;                     /* same shape as image */
+  pointer-events: none;                   /* don't block mouse events */
+  box-sizing: border-box;
+}
+
+
+/* right content area (navy) */
+.service-content {
+  flex: 1;
+  background: #06094a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+/* title styling */
+.service-title {
+  color: #fcfafa;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.4;
+  max-width: 95%;
+  padding: 8px 0;
+}
+
+/* hover lift */
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(12, 21, 40, 0.12);
+}
+
+
+/* 2 columns tablet */
+@media (max-width: 980px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+  .service-card {
+    height: 170px;
+  }
+  .service-image {
+    clip-path: polygon(0 0, 70% 0, 100% 100%, 0% 100%);
+  }
+}
+
+/* 1 column mobile */
+@media (max-width: 640px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .service-card {
+    height: 180px;
+    flex-direction: row;
+  }
+  /* on small screens prefer rectangular image (no slant) */
+  @media (max-width: 640px) {
+  .service-image {
+    flex: 0 0 45%;
+    height: 100%;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    background-size: cover !important;
+    background-position: center !important;
+  }
+}
+
+  .service-content {
+    padding: 0 18px;
+  }
+  .services-banner h1 {
+    font-size: 40px;
+    padding: 8px 0;
+  }
+}

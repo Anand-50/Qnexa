@@ -1,0 +1,336 @@
+/* Careers page - Unique Rectangular Card Design */
+
+/* Base */
+.careers-page {
+  font-family: "Inter", Arial, sans-serif;
+  color: #111827;
+  background: #fff;
+  min-height: 100vh;
+}
+
+/* Banner: larger vertical space */
+.careers-banner {
+  background: #06094a;
+  padding: 80px 0 60px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.careers-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #fff, transparent);
+}
+
+.careers-banner h1 {
+  color: #fff;
+  font-size: 64px;
+  margin: 0;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+/* Body wrapper */
+.careers-body {
+  width: 80%;
+  max-width: 1300px;
+  margin: 56px auto 100px;
+  padding: 0;
+}
+
+/* Intro area */
+.careers-intro {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  margin-bottom: 48px;
+  padding-top: 6px;
+}
+
+.intro-left {
+  flex: 1 1 62%;
+  padding-right: 10px;
+}
+
+.intro-left h2 {
+  color: #06104d;
+  font-size: 40px;
+  margin: 0 0 12px;
+  line-height: 1.05;
+  background: linear-gradient(135deg, #06104d 0%, #1e40af 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.intro-left p {
+  color: #243045;
+  line-height: 1.9;
+  font-size: 17px;
+  margin: 0;
+  max-width: 90%;
+}
+
+/* Testimonial block */
+.intro-right {
+  flex: 0 0 34%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.testimonial {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 8px 28px rgba(12,21,40,0.06);
+  border: 1px solid #f1f5f9;
+}
+
+.testimonial img {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(12,21,40,0.06);
+}
+
+.testimonial-text p {
+  margin: 0 0 8px 0;
+  color: #243045;
+  line-height: 1.65;
+  font-size: 15.5px;
+}
+
+.t-meta {
+  color: #06104d;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* UNIQUE RECTANGULAR CARDS GRID */
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 42px;
+  align-items: start;
+}
+
+/* Rectangular Card Design */
+.career-card-rectangular {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 18px 50px rgba(12,21,40,0.06);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid #f8fafc;
+  position: relative;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.career-card-rectangular::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--card-gradient, linear-gradient(135deg, #667eea 0%, #764ba2 100%));
+  z-index: 2;
+}
+
+.card-image-section {
+  flex: 0 0 55%;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.card-gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, transparent 100%);
+  transition: all 0.4s ease;
+}
+
+.card-title-wrapper {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+.card-title {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.card-content {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-description {
+  color: #243045;
+  line-height: 1.6;
+  margin: 0 0 16px 0;
+  font-size: 15px;
+  flex-grow: 1;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.apply-btn {
+  background: linear-gradient(135deg, #06094a 0%, #1e40af 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(6, 9, 74, 0.2);
+}
+
+.apply-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(6, 9, 74, 0.3);
+}
+
+.card-decoration {
+  display: flex;
+  gap: 6px;
+}
+
+.decoration-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effects */
+.career-card-rectangular:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 30px 80px rgba(12,21,40,0.15);
+}
+
+.career-card-rectangular:hover .card-gradient-overlay {
+  background: linear-gradient(135deg, rgba(0,0,0,0.5) 0%, transparent 100%);
+}
+
+.career-card-rectangular:hover .decoration-dot {
+  background: var(--card-gradient, linear-gradient(135deg, #667eea 0%, #764ba2 100%));
+  transform: scale(1.2);
+}
+
+.career-card-rectangular:hover .decoration-dot:nth-child(2) {
+  transition-delay: 0.1s;
+}
+
+.career-card-rectangular:hover .decoration-dot:nth-child(3) {
+  transition-delay: 0.2s;
+}
+
+/* Bottom quote CTA */
+.careers-quote {
+  margin-top: 56px;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  padding: 34px 28px;
+  border-left: 6px solid #06094a;
+  border-radius: 12px;
+  box-shadow: 0 14px 40px rgba(12,21,40,0.04);
+  position: relative;
+  overflow: hidden;
+}
+
+.careers-quote::before {
+  content: '"';
+  position: absolute;
+  top: 10px;
+  right: 30px;
+  font-size: 120px;
+  color: #06094a;
+  opacity: 0.1;
+  font-family: serif;
+}
+
+.quote-text {
+  margin: 0;
+  color: #06104d;
+  font-weight: 700;
+  font-size: 18.5px;
+  line-height: 1.6;
+  position: relative;
+  z-index: 2;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 1100px) {
+  .careers-body { width: 86%; max-width: 1100px; }
+  .careers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 34px;
+  }
+  .career-card-rectangular { height: 300px; }
+  .intro-left h2 { font-size: 34px; }
+  .intro-left p { font-size: 16px; }
+}
+
+@media (max-width: 760px) {
+  .careers-body { width: 92%; margin: 36px auto 80px; }
+  .careers-intro { flex-direction: column; gap: 22px; align-items: stretch; }
+  .intro-right { justify-content: flex-start; }
+  .testimonial { width: 100%; }
+  .careers-grid { grid-template-columns: 1fr; gap: 26px; }
+  .career-card-rectangular { height: 280px; }
+  .card-content { padding: 18px; }
+  .card-title { font-size: 20px; }
+  .card-description { font-size: 14px; }
+  .careers-banner h1 { font-size: 44px; padding: 18px 0; }
+  .quote-text { font-size: 16px; }
+}
+
+@media (max-width: 420px) {
+  .career-card-rectangular { height: 260px; }
+  .card-content { padding: 14px; }
+  .card-title { font-size: 18px; }
+  .apply-btn { padding: 10px 20px; font-size: 13px; }
+  .intro-left h2 { font-size: 28px; }
+}
+.careers-joinus-divider {
+  width: 100%;
+  border-bottom: 1.8px dashed #c7cddd;
+  margin: 60px 0 40px;
+}
+
